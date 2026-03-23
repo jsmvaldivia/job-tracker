@@ -1,0 +1,30 @@
+{
+  "name": "job-tracker-api",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "generate": "drizzle-kit generate",
+    "migrate": "drizzle-kit migrate",
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "test:run": "vitest run"
+  },
+  "dependencies": {
+    "hono": "^4",
+    "@libsql/client": "^0.14",
+    "drizzle-orm": "^0.38",
+    "@anthropic-ai/sdk": "^0.39",
+    "@job-tracker/types": "workspace:*"
+  },
+  "devDependencies": {
+    "wrangler": "^4",
+    "drizzle-kit": "^0.30",
+    "typescript": "^5",
+    "@cloudflare/workers-types": "^4",
+    "vitest": "^4.1",
+    "@vitest/ui": "^4.1",
+    "better-sqlite3": "^11",
+    "@types/better-sqlite3": "^7"
+  }
+}
